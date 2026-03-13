@@ -123,9 +123,7 @@ http://localhost:3000
 src
  ├── components
  │     └── Shapes.jsx
- │
- ├── pages
- │     └── Hero.jsx
+       └── Hero.jsx
  │
  ├── App.jsx
  └── main.jsx
